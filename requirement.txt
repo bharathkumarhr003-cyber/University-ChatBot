@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+langchain
+ctransformers[cuda]
+faiss-cpu
+pypdf
+sentence-transformers
+python-dotenv
